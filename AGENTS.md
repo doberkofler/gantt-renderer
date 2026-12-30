@@ -8,7 +8,7 @@ The project uses `pnpm` as the package manager and `vite` for development/build.
 
 ### Mandatory Validation After Code Changes
 
-- After making code changes, always run `pnpm run ci` and `pnpm run integration-test` before considering the task complete.
+- After making code changes, always run `pnpm run verify` and `pnpm run integration-test` before considering the task complete.
 - A task is complete only when both commands finish successfully with no errors and no warnings.
 
 ### Core Commands
@@ -24,7 +24,7 @@ The project uses `pnpm` as the package manager and `vite` for development/build.
 - **Format Code:** `pnpm run format` (`oxfmt --write` + `stylelint --fix`)
 - **Format Check:** `pnpm run format:check` (`oxfmt --check`)
 - **Run All Tests:** `pnpm run test` (`vitest run`)
-- **CI Pipeline:** `pnpm run ci` (typecheck, lint, CSS lint, format check, build, test)
+- **CI Pipeline:** `pnpm run verify` (typecheck, lint, CSS lint, format check, build, test)
 
 ### Running Specific Tests
 
@@ -118,7 +118,7 @@ The project uses `oxlint` for fast linting. Configuration is located in `oxlint.
 
 ### Continuous Integration
 
-The `pnpm run ci` command is the source of truth for repository health. Always ensure this command passes before submitting changes.
+The `pnpm run verify` command is the source of truth for repository health. Always ensure this command passes before submitting changes.
 
 ## Quality Guardrails
 

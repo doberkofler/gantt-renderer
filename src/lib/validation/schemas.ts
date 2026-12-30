@@ -40,7 +40,7 @@ const TaskLeafSchema = z
 		/** 0–100 completion percentage (integer). */
 		percentComplete: z.number().int().min(0).max(100).default(0),
 	})
-	.refine((t) => t.endDate >= t.startDate, {message: 'endDate must be on or after startDate', path: ['endDate']});
+	.refine((t) => t.endDate >= t.startDate, {error: 'endDate must be on or after startDate', path: ['endDate']});
 
 /** @internal */
 const TaskProjectSchema = z
@@ -59,7 +59,7 @@ const TaskProjectSchema = z
 		 */
 		open: z.boolean().default(true),
 	})
-	.refine((t) => t.endDate >= t.startDate, {message: 'endDate must be on or after startDate', path: ['endDate']});
+	.refine((t) => t.endDate >= t.startDate, {error: 'endDate must be on or after startDate', path: ['endDate']});
 
 /** @internal */
 const TaskMilestoneSchema = z.object({
@@ -94,7 +94,7 @@ const LinkSchema = z
 		data: z.record(z.string(), z.unknown()).optional(),
 	})
 	.refine((l) => l.source !== l.target, {
-		message: 'A link cannot connect a task to itself',
+		error: 'A link cannot connect a task to itself',
 		path: ['target'],
 	});
 

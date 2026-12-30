@@ -27,7 +27,7 @@ Open the local Vite URL shown in the terminal to view the demo.
 - `pnpm run test:build` - Run build regression tests verifying library output.
 - `pnpm run integration-test` - Run Playwright integration tests.
 - `pnpm run docs:api` - Generate TypeDoc API documentation into `docs/api/`.
-- `pnpm run ci` - Run typecheck, lint, format check, library build, demo build, and tests.
+- `pnpm run verify` - Run typecheck, lint, format check, library build, demo build, and tests.
 
 ## Demo Verification
 
