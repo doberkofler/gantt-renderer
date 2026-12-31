@@ -14,6 +14,8 @@ export function css(elem: HTMLElement, styles: Partial<CSSStyleDeclaration>): vo
 /**
  * Typed element factory. Avoids littering `as HTMLElement` casts everywhere.
  *
+ * @returns A new element with the supplied properties and attributes applied.
+ *
  * @example
  *   const div = el('div', {className: 'gantt-bar'});
  *   const svg = el('svg', {}, 'http://www.w3.org/2000/svg');
