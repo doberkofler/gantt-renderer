@@ -232,7 +232,7 @@
 		}
 	},
 	"scripts": {
-		"typecheck": "node ./node_modules/typescript7/bin/tsc --noEmit",
+		"typecheck": "tsc --noEmit",
 		"lint": "oxlint",
 		"lint:css": "stylelint 'src/**/*.css'",
 		"lint:css:fix": "stylelint --fix 'src/**/*.css'",
@@ -285,7 +285,6 @@
 		"tsdown": "0.23.13",
 		"typedoc": "0.28.20",
 		"typescript": "6.0.3",
-		"typescript7": "npm:typescript@7.1.2",
 		"vite": "8.4.6",
 		"vitest": "5.1.2"
 	},
